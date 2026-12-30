@@ -1,0 +1,10 @@
+{
+  "name": "pm-skills",
+  "version": "0.1.0",
+  "description": "Four skills for product managers who work with AI agents: write your taste down as rules, map who decides at each step, sort decisions into lanes, and write a QA checklist from the code.",
+  "author": {
+    "name": "@naotouto7"
+  },
+  "repository": "https://github.com/candicehou07/naomi-shares",
+  "keywords": ["product-management", "agents", "review", "qa", "decision-making"]
+}
