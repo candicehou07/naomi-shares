@@ -1,0 +1,14 @@
+{
+  "name": "naomi-shares",
+  "description": "Skills and plugins shared in public by @naotouto7.",
+  "owner": {
+    "name": "@naotouto7"
+  },
+  "plugins": [
+    {
+      "name": "pm-skills",
+      "source": "./pm-skills",
+      "description": "Four skills for product managers who work with AI agents: write your taste down as rules, map who decides at each step, sort decisions into lanes, and write a QA checklist from the code."
+    }
+  ]
+}
